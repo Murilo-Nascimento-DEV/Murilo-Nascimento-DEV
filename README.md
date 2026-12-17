@@ -1,4 +1,4 @@
-# Olá! Eu sou Murilo Henrique 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Hello%2C+my+name+is+Murilo+;How+vexingly+quick+daft+zebras+jump)](https://git.io/typing-svg)
 
 ### Desenvolvedor de Software Júnior
 
